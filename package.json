@@ -1,6 +1,6 @@
 {
   "name": "kcc-pl-system",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -13,5 +13,11 @@
     "react-dom": "19.0.0",
     "recharts": "^2.15.0",
     "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
   }
 }
